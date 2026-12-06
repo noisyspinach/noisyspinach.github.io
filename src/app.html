@@ -6,7 +6,7 @@
 		<meta name="text-scale" content="scale" />
 		%sveltekit.head%
 	</head>
-	<script type="application/vnd.discord.component-embed+json">
+	<script id="discord:component-embed" type="application/vnd.discord.component-embed+json">
 		{
 			"component": {
 				"type": 17,
@@ -15,7 +15,10 @@
 					{
 						"type": 9,
 						"components": [
-							{ "type": 10, "content": "## dotun / noisyspinach" },
+							{
+								"type": 10,
+								"content": "## dotun / noisyspinach"
+							},
 							{
 								"type": 10,
 								"content": "i do mostly web dev although i can use Java/Kotlin, C/C++, Rust and more.\n\ni am also a website moderator on PenguinMod and Hymenia."
@@ -23,12 +26,21 @@
 						],
 						"accessory": {
 							"type": 11,
-							"media": { "url": "https://dotun.cc/pfp.png" },
+							"media": {
+								"url": "https://dotun.cc/pfp.png"
+							},
 							"description": "My profile picture"
 						}
 					},
-					{ "type": 14, "divider": true, "spacing": 1 },
-					{ "type": 10, "content": "i am currently working on Hymenia, Lichenic and Semmes." },
+					{
+						"type": 14,
+						"divider": true,
+						"spacing": 1
+					},
+					{
+						"type": 10,
+						"content": "i am currently working on Hymenia, Lichenic and Semmes."
+					},
 					{
 						"type": 1,
 						"components": [
@@ -36,7 +48,9 @@
 								"type": 2,
 								"style": 5,
 								"label": "Website",
-								"emoji": { "name": "📃" },
+								"emoji": {
+									"name": "📃"
+								},
 								"url": "https://dotun.cc"
 							}
 						]
