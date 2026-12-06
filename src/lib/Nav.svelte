@@ -1,10 +1,11 @@
 <script>
 	import { page } from '$app/state';
+	import { asset, resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 
 	let links = [
-		{ href: '/', label: 'Home' },
-		{ href: '/projects', label: 'Projects' }
+		{ path: '/', href: resolve('/'), label: 'Home' },
+		{ path: '/projects', href: resolve('/projects'), label: 'Projects' }
 	];
 
 	/** @type {HTMLElement | undefined} */
@@ -17,9 +18,7 @@
 
 	// -1 = none
 	let index = $derived(
-		links.findIndex((l) =>
-			l.href === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(l.href)
-		)
+		links.findIndex((link) => page.route.id === link.path)
 	);
 
 	// follow the route (back button, links in the page)
@@ -62,8 +61,8 @@
 <header class="site-header">
 	<nav class="site-nav">
 		<div class="glass" bind:this={bar} aria-hidden="true"></div>
-		<a href="/" class="logo" aria-label="home">
-			<img src="/favicon.svg" alt="" width="36" height="36" />
+		<a href={resolve('/')} class="logo" aria-label="home">
+			<img src={asset('favicon.svg')} alt="" width="36" height="36" />
 		</a>
 		<div class="tabs" bind:this={tabsEl}>
 			{#each links as link, i}

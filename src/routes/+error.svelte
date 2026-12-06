@@ -1,5 +1,6 @@
 <script>
 	import { page } from '$app/state';
+	import { resolve } from '$app/paths';
 </script>
 
 <svelte:head>
@@ -14,5 +15,5 @@
 			? "The page you're looking for doesn't exist."
 			: 'Something went wrong while loading this page.'}
 	</p>
-	<a href="/">Back to home</a>
+	<a href={resolve('/')}>Back to home</a>
 </section>

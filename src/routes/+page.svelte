@@ -1,4 +1,5 @@
 <script>
+	import { asset, resolve } from '$app/paths';
 	import ProfilePicture from '#lib/ProfilePicture.svelte';
 	import RollingFavicon from '#lib/RollingFavicon.svelte';
 </script>
@@ -23,8 +24,12 @@
 		</p>
 		<p>
 			i am currently working on Hymenia, Lichenic and Semmes. you can see more about those on my
-			<a href="/projects">projects page</a>.
+			<a href={resolve('/projects')}>projects page</a>.
 		</p>
 	</div>
 </section>
-<RollingFavicon images={['/favicon.svg', '/favicon-clicked.svg']} size={40} speed={100} />
+<RollingFavicon
+	images={[asset('favicon.svg'), asset('favicon-clicked.svg')]}
+	size={40}
+	speed={100}
+/>

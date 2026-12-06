@@ -66,6 +66,7 @@ jobs:
           cache: ${{ steps.detect-package-manager.outputs.manager }}
 
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v5
 
       - name: Install Dependencies
@@ -73,6 +74,8 @@ jobs:
 
       - name: Build with SvelteKit
         run: ${{ steps.detect-package-manager.outputs.runner }} npm run build
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
       - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3

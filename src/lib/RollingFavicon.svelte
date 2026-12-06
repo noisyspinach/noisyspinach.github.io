@@ -1,9 +1,14 @@
 <script>
+	import { asset } from '$app/paths';
 	import { onMount } from 'svelte';
 
 	/** first picture rolls, second shows when stopped
 	 * @type {{ images?: string[], size?: number, speed?: number }} */
-	let { images = ['/favicon.svg', '/favicon-clicked.svg'], size = 40, speed = 100 } = $props();
+	let {
+		images = [asset('favicon.svg'), asset('favicon-clicked.svg')],
+		size = 40,
+		speed = 100
+	} = $props();
 
 	let stopped = $state(false);
 	let width = $state(0);
