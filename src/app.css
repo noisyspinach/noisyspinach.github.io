@@ -112,6 +112,19 @@ body {
 	color: inherit;
 }
 
+.error-page .error-status {
+	margin-bottom: 8px;
+	font-size: 20px;
+}
+
+.error-page h1 {
+	margin-bottom: 12px;
+}
+
+.error-page a {
+	color: inherit;
+}
+
 .profile-picture {
 	flex: none;
 	display: block;
