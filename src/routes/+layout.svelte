@@ -1,6 +1,7 @@
 <script>
+	import Footer from '#lib/Footer.svelte';
 	import Nav from '#lib/Nav.svelte';
-	import { asset } from '$app/paths';
+	import Runner from '#lib/RollingFavicon.svelte';
 	import '@fontsource/adwaita-sans';
 	import '../app.css';
 
@@ -8,12 +9,11 @@
 	let { children } = $props();
 </script>
 
-<svelte:head>
-	<link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
-</svelte:head>
-
 <Nav />
 
-<main class="page-main">
+<main>
 	{@render children()}
 </main>
+
+<Footer />
+<Runner />
