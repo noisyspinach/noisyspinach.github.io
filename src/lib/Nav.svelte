@@ -5,7 +5,8 @@
 
 	let links = [
 		{ path: '/', href: resolve('/'), label: 'Home' },
-		{ path: '/projects', href: resolve('/projects'), label: 'Projects' }
+		{ path: '/projects', href: resolve('/projects'), label: 'Projects' },
+		{ path: '/', href: https://discord.gg/4jMMEY9WAN, label: 'Discord Server' },
 	];
 
 	/** @type {HTMLElement | undefined} */
